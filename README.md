@@ -72,4 +72,4 @@ Everything lives in `main.cpp`, organized into numbered sections so it's easy to
 - [ ] Ghost/best-time replay
 
 ## License
-MIT — do whatever you'd like with it.
+MIT - do whatever you'd like with it.
