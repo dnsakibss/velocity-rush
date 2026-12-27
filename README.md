@@ -1,4 +1,4 @@
-# Velocity Rush — 3D Racing Game
+# Velocity Rush - 3D Racing Game
 
 A 3D racing game built with **C++ and GLUT/OpenGL** (fixed-function pipeline), written as a single `main.cpp`. Drive through checkpoints across three hand-built tracks, avoid obstacles, and race the clock. Built as a portfolio project.
 
